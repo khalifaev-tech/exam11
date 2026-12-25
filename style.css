@@ -35,8 +35,10 @@ body {
     display: flex;
     gap: 8px;
 }
-
-
+.liv{
+    position: relative;
+   left: 95px;
+}
 
 .menu {
     display: flex;
