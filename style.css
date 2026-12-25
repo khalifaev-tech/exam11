@@ -717,4 +717,103 @@ body {
     top: 18px;
     left: 18px;
 }
-    
+
+
+.chapter {
+    background-color: #f4f7fc;
+    padding: 60px 0;
+}
+
+.chapter h2 {
+    color: #1b3760;
+    font-size: 32px;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    text-align: center;
+}
+
+.chapter-line {
+    width: 35px;
+    height: 3px;
+    background-color: #ffca42;
+    margin: 18px auto 48px;
+}
+
+
+
+.chapter-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.chapter-box {
+    background-color: white;
+    padding: 28px;
+}
+
+.chapter-box h3 {
+    color: #1b3760;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.chapter-box p {
+    color: #999;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.chapter-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.chapter-info span {
+    color: #1b3760;
+    font-family: Georgia, serif;
+    font-size: 15px;
+}
+
+.chapter-info small {
+    color: #999;
+    font-size: 12px;
+    margin-right: 20px;
+}
+
+
+
+.chapter-bottom {
+    text-align: center;
+    margin-top: 45px;
+}
+
+.chapter-bottom button {
+    background-color: #ffca42;
+    border: none;
+    padding: 18px 65px;
+    color: #1b3760;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.chapter-bottom p {
+    color: #999;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+.chapter-bottom span {
+    color: #1b3760;
+    font-size: 13px;
+}
+
+.chapter-bottom a {
+    color: #999;
+    text-decoration: none;
+}
