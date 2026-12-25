@@ -570,3 +570,58 @@ body {
     line-height: 1.6;
     margin-top: 18px;
 }
+
+
+.color {
+    background-color: #1a3764;
+    padding: 40px 0;
+}
+
+.color-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.color-left {
+    width: 45%;
+}
+
+.color-left h2 {
+    color: white;
+    font-size: 38px;
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.color-line {
+    width: 43px;
+    height: 3px;
+    background-color: #ffca42;
+    margin: 22px 0;
+}
+
+.color-left p {
+    color: #b5c4d9;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.color-left button {
+    background-color: transparent;
+    border: 2px solid #ffca42;
+    color: white;
+    font-size: 16px;
+    padding: 16px 43px;
+    margin-top: 22px;
+    cursor: pointer;
+}
+
+.color-right {
+    width: 50%;
+}
+
+.color-right img {
+    width: 100%;
+    display: block;
+}
