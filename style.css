@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: #1b3760;
+    background-color:#1B3764;
     font-family: Arial, sans-serif;
 }
 
@@ -34,4 +34,126 @@ body {
 .social {
     display: flex;
     gap: 8px;
+}
+
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.menu .active {
+    color: #ffca42;
+}
+
+.button {
+    background-color: #ffca42;
+    border: none;
+    padding: 15px 35px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+
+.main {
+    padding: 65px 0;
+}
+
+.main .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.left {
+    width: 50%;
+}
+
+.welcome {
+    color: white;
+    font-family: Georgia, serif;
+    margin-bottom: 12px;
+}
+
+.welcome::before {
+    content: "";
+    display: inline-block;
+    width: 25px;
+    height: 2px;
+    background-color: #ffca42;
+    margin-right: 12px;
+    vertical-align: middle;
+}
+
+.left h1 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+.text {
+    color: #b5c4d9;
+    font-size: 19px;
+    line-height: 1.7;
+    margin-top: 20px;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 27px;
+}
+
+.bottom a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+    padding-bottom: 5px;
+    font-family: Georgia, serif;
+}
+
+
+
+.info {
+    display: flex;
+    gap: 35px;
+    margin-top: 32px;
+}
+
+.info h3 {
+    color: white;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 25px;
+}
+
+.info p {
+    color: #b5c4d9;
+    font-size: 19px;
+    margin-top: 14px;
+    padding-left: 20px;
+}
+
+
+
+.right {
+    width: 48%;
+}
+
+.right img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
