@@ -507,3 +507,66 @@ body {
     margin-top: 8px;
 }
 
+
+
+
+
+
+.trusted {
+    background-color: white;
+    padding: 60px 0;
+}
+
+.trusted h2 {
+    color: #1b3760;
+    font-size: 40px;
+    font-family: Georgia, serif;
+    font-weight: normal;
+    text-align: center;
+}
+
+.trusted-line {
+    width: 50px;
+    height: 3px;
+    background-color: #ffca42;
+    margin: 25px auto 50px;
+}
+
+.trusted-main {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.trusted-box {
+    width: 25%;
+    text-align: center;
+}
+
+.trusted-img {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.trusted-img img {
+    max-width: 100%;
+    max-height: 110px;
+    display: block;
+}
+
+.trusted-box h3 {
+    color: #1b3760;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    margin-top: 15px;
+}
+
+.trusted-box p {
+    color: #999;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-top: 18px;
+}
